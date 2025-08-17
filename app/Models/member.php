@@ -21,3 +21,4 @@ class Member extends Model
         return $this->hasMany(Booking::class);
     }
 }
+
